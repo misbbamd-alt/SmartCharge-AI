@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register | SmartCharge AI</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Registration Section -->
+
+    <section class="register-section">
+
+        <div class="register-container">
+
+            <h1>SmartCharge AI</h1>
+
+            <h2>Create Your Account</h2>
+
+            <p class="register-intro">
+                Join our EV charger sharing platform.
+            </p>
+
+            <form>
+
+                <label for="fullname">Full Name</label>
+                <input
+                    type="text"
+                    id="fullname"
+                    placeholder="Enter your full name"
+                    required
+                >
+
+                <label for="reg-email">Email Address</label>
+                <input
+                    type="email"
+                    id="reg-email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="phone">Phone Number</label>
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="Enter your phone number"
+                    required
+                >
+
+                <label for="reg-password">Password</label>
+                <input
+                    type="password"
+                    id="reg-password"
+                    placeholder="Create a password"
+                    required
+                >
+
+                <label for="confirm-password">Confirm Password</label>
+                <input
+                    type="password"
+                    id="confirm-password"
+                    placeholder="Confirm your password"
+                    required
+                >
+
+                <label>Account Type</label>
+
+                <div class="account-type">
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="account"
+                            value="ev-user"
+                            required
+                        >
+                        EV User
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="account"
+                            value="homeowner"
+                        >
+                        Homeowner
+                    </label>
+
+                </div>
+
+                <button type="submit">Create Account</button>
+
+            </form>
+
+            <p class="login-link">
+                Already have an account?
+                <a href="login.html">Login</a>
+            </p>
+
+            <a href="index.html" class="back-home">
+                Back to Home
+            </a>
+
+        </div>
+
+    </section>
+
+</body>
+</html>

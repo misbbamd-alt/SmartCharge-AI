@@ -424,3 +424,108 @@ button:hover {
     margin-top: 20px;
     font-size: 14px;
 }
+
+/* Registration Page */
+
+.register-section {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: #f3faf5;
+}
+
+.register-container {
+    width: 100%;
+    max-width: 500px;
+    padding: 40px;
+    background-color: #ffffff;
+    border: 1px solid #e1eee4;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.register-container h1 {
+    color: #16834a;
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.register-container h2 {
+    color: #173d29;
+    font-size: 26px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.register-intro {
+    color: #606b63;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.register-container form > label {
+    display: block;
+    color: #202b25;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.register-container input:not([type="radio"]) {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d5e5da;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    font-size: 15px;
+}
+
+.register-container input:focus {
+    outline: none;
+    border-color: #16834a;
+}
+
+.account-type {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 25px;
+}
+
+.account-type label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #606b63;
+    font-size: 15px;
+}
+
+.account-type input {
+    accent-color: #16834a;
+}
+
+.register-container button {
+    width: 100%;
+    padding: 14px;
+}
+
+.login-link {
+    text-align: center;
+    color: #606b63;
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+.login-link a {
+    color: #16834a;
+    text-decoration: none;
+}
+
+/* Responsive Registration Page */
+
+@media (max-width: 600px) {
+    .register-container {
+        padding: 25px;
+    }
+}
