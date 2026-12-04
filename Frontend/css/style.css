@@ -529,3 +529,140 @@ button:hover {
         padding: 25px;
     }
 }
+
+/* Charger Search Page */
+
+.charger-search {
+    padding: 70px 8%;
+    text-align: center;
+    background-color: #f3faf5;
+}
+
+.charger-search h1 {
+    font-size: 40px;
+    color: #173d29;
+    margin-bottom: 15px;
+}
+
+.charger-search p {
+    color: #606b63;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    max-width: 650px;
+    margin: auto;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #d5e5da;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.search-box input:focus {
+    outline: none;
+    border-color: #16834a;
+}
+
+.available-chargers {
+    padding: 70px 8%;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.available-chargers h2 {
+    font-size: 34px;
+    color: #173d29;
+    margin-bottom: 12px;
+}
+
+.charger-intro {
+    color: #606b63;
+    font-size: 17px;
+    margin-bottom: 40px;
+}
+
+.charger-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.charger-card {
+    padding: 28px;
+    border: 1px solid #e1eee4;
+    border-radius: 12px;
+    background-color: #f3faf5;
+    text-align: left;
+}
+
+.charger-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.charger-heading h3 {
+    color: #173d29;
+    font-size: 19px;
+}
+
+.available,
+.booked {
+    font-size: 12px;
+    padding: 6px 10px;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+.available {
+    color: #16834a;
+    background-color: #e1f3e7;
+}
+
+.booked {
+    color: #956b15;
+    background-color: #fff1cc;
+}
+
+.charger-card p {
+    color: #606b63;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.charger-card > h3 {
+    color: #16834a;
+    font-size: 21px;
+    margin: 20px 0;
+}
+
+.charger-card button {
+    width: 100%;
+}
+
+@media (max-width: 900px) {
+    .charger-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .search-box {
+        flex-direction: column;
+    }
+
+    .charger-container {
+        grid-template-columns: 1fr;
+    }
+}
