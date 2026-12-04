@@ -666,3 +666,12 @@ button:hover {
         grid-template-columns: 1fr;
     }
 }
+
+html {
+    scroll-behavior: smooth;
+}
+
+#how-it-works,
+#about {
+    scroll-margin-top: 100px;
+}
