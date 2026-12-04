@@ -675,3 +675,81 @@ html {
 #about {
     scroll-margin-top: 100px;
 }
+
+/* Homeowner Charger Registration Page */
+
+.add-charger-section {
+    min-height: 100vh;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f3faf5;
+}
+
+.add-charger-container {
+    width: 100%;
+    max-width: 550px;
+    padding: 40px;
+    background-color: #ffffff;
+    border: 1px solid #e1eee4;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.add-charger-container h1 {
+    color: #16834a;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.add-charger-intro {
+    color: #606b63;
+    text-align: center;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.add-charger-container label {
+    display: block;
+    color: #202b25;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.add-charger-container input,
+.add-charger-container select,
+.add-charger-container textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d5e5da;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+.add-charger-container input:focus,
+.add-charger-container select:focus,
+.add-charger-container textarea:focus {
+    outline: none;
+    border-color: #16834a;
+}
+
+.add-charger-container textarea {
+    resize: vertical;
+}
+
+.add-charger-container button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 5px;
+}
+
+@media (max-width: 600px) {
+    .add-charger-container {
+        padding: 25px;
+    }
+}

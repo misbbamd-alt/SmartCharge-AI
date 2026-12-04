@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Share Your Charger | SmartCharge AI</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <header>
+        <h2>SmartCharge AI</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="chargers.html">Find Chargers</a>
+            <a href="index.html#how-it-works">How It Works</a>
+            <a href="index.html#about">About Us</a>
+        </nav>
+
+        <button>Login</button>
+    </header>
+
+
+    <!-- Charger Registration Section -->
+
+    <section class="add-charger-section">
+
+        <div class="add-charger-container">
+
+            <h1>Share Your Charger</h1>
+
+            <p class="add-charger-intro">
+                Register your EV charger and make it accessible
+                to electric vehicle owners nearby.
+            </p>
+
+            <form>
+
+                <label for="charger-name">Charger Name</label>
+                <input
+                    type="text"
+                    id="charger-name"
+                    placeholder="Enter charger name"
+                    required
+                >
+
+                <label for="location">Location</label>
+                <input
+                    type="text"
+                    id="location"
+                    placeholder="Enter your charger location"
+                    required
+                >
+
+                <label for="charger-type">Charger Type</label>
+                <select id="charger-type" required>
+                    <option value="">Select charger type</option>
+                    <option value="AC">AC Charger</option>
+                    <option value="DC">DC Charger</option>
+                </select>
+
+                <label for="charging-speed">Charging Speed (kW)</label>
+                <input
+                    type="number"
+                    id="charging-speed"
+                    placeholder="Enter charging speed"
+                    min="1"
+                    required
+                >
+
+                <label for="price">Price per kWh (₹)</label>
+                <input
+                    type="number"
+                    id="price"
+                    placeholder="Enter price"
+                    min="0"
+                    step="0.01"
+                    required
+                >
+
+                <label for="availability">Availability</label>
+                <select id="availability" required>
+                    <option value="">Select availability</option>
+                    <option value="Available">Available</option>
+                    <option value="Unavailable">Unavailable</option>
+                </select>
+
+                <label for="description">Additional Details</label>
+                <textarea
+                    id="description"
+                    placeholder="Enter additional information about your charger"
+                    rows="4"
+                ></textarea>
+
+                <button type="submit">Register Charger</button>
+
+            </form>
+
+            <a href="index.html" class="back-home">
+                Back to Home
+            </a>
+
+        </div>
+
+    </section>
+
+
+</body>
+</html>
